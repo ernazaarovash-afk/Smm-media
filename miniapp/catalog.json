@@ -69,19 +69,5 @@
   "mat_uz": "Kumush 925",
   "stock": "Под заказ",
   "photo": ""
- },
- {
-  "id": "БЖ-001",
-  "ru": "Бижутерия: набор серьги, цепочка и кольцо",
-  "uz": "Bijuteriya to'plami: sirg'alar, zanjir va uzuk",
-  "cat_ru": "Бижутерия",
-  "cat_uz": "Bijuteriya",
-  "price": "100000",
-  "desc_ru": "Недорогой набор бижутерии: серьги, цепочка и кольцо.",
-  "desc_uz": "Arzon bijuteriya to'plami: sirg'alar, zanjir va uzuk.",
-  "mat_ru": "Бижутерия",
-  "mat_uz": "Bijuteriya",
-  "stock": "Под заказ",
-  "photo": ""
  }
 ]
