@@ -26,7 +26,8 @@
   "mat_ru": "Серебро 925",
   "mat_uz": "Kumush 925",
   "stock": "Под заказ",
-  "photo": ""
+  "photo": "img/JV002.jpg",
+  "illus": true
  },
  {
   "id": "ЖВ-003",
@@ -40,7 +41,8 @@
   "mat_ru": "Серебро 925",
   "mat_uz": "Kumush 925",
   "stock": "Под заказ",
-  "photo": ""
+  "photo": "img/JV003.jpg",
+  "illus": true
  },
  {
   "id": "ЖВ-004",
@@ -54,7 +56,8 @@
   "mat_ru": "Серебро 925",
   "mat_uz": "Kumush 925",
   "stock": "Под заказ",
-  "photo": ""
+  "photo": "img/JV004.jpg",
+  "illus": true
  },
  {
   "id": "ЖВ-005",
@@ -68,6 +71,7 @@
   "mat_ru": "Серебро 925",
   "mat_uz": "Kumush 925",
   "stock": "Под заказ",
-  "photo": ""
+  "photo": "img/JV005.jpg",
+  "illus": true
  }
 ]
