@@ -148,8 +148,12 @@ $('bar').addEventListener('click',e=>{const b=e.target.closest('.chip'); if(b){c
 $('grid').addEventListener('click',e=>{const c=e.target.closest('.card'); if(c)openP(c.dataset.id)});
 $('cl').onclick=()=>closeP(); window.addEventListener('popstate',()=>closeP(true));
 if(tg){try{tg.BackButton.onClick(()=>closeP())}catch(e){}}
-$('b-o').onclick=()=>{ if(!cur)return; go(`https://t.me/${BOT}?start=order_${encodeURIComponent(cur.id)}`) };
-$('b-q').onclick=()=>{ if(!cur)return; go(`https://t.me/${BOT}?start=ask_${encodeURIComponent(cur.id)}`) };
+// Telegram start: only A-Z a-z 0-9 _ - (max 64). Article goes as percent-code with '-' instead of '%'.
+// Bot decodes: decodeURL(replace(code; /-/g; "%")). Example: ЖВ-001 -> -D0-96-D0-92-2D001
+const code=id=>encodeURIComponent(String(id)).replace(/[-_.!~*'()]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase()).replace(/%/g,'-');
+const deep=k=>`https://t.me/${BOT}?start=${k}_${code(cur.id)}_${lang}`;
+$('b-o').onclick=()=>{ if(!cur)return; go(deep('order')) };
+$('b-q').onclick=()=>{ if(!cur)return; go(deep('ask')) };
 $('l-ru').onclick=()=>{lang='ru';try{localStorage.setItem('lang','ru')}catch(e){}render()};
 $('l-uz').onclick=()=>{lang='uz';try{localStorage.setItem('lang','uz')}catch(e){}render()};
 $('q').oninput=render;
